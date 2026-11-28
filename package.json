@@ -1,0 +1,15 @@
+{
+  "name": "kkutt-dpo-bot",
+  "version": "1.0.0",
+  "description": "Telegram бот ДПО ККУТТ с React WebApp",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js",
+    "dev": "node --watch bot.js",
+    "build:webapp": "cd webapp && node node_modules/vite/bin/vite.js build"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "telegraf": "^4.16.3"
+  }
+}
